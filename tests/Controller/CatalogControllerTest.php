@@ -2,12 +2,18 @@
 
 namespace App\Tests\Controller;
 
+use App\Kernel;
 use Symfony\Bundle\FrameworkBundle\Test\WebTestCase;
 use Symfony\Component\HttpFoundation\Response;
 
 class CatalogControllerTest extends WebTestCase
 {
     private $client;
+
+    protected static function getKernelClass(): string
+    {
+        return Kernel::class;
+    }
 
     protected function setUp(): void
     {
